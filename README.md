@@ -2,7 +2,7 @@ This repository contains the core functionality of Doodle3D Transform.
 
 ## Build & run locally
 ```bash
-git clone git@github.com:Doodle3D/Doodle3D-Core.git
+git clone git@github.com:deadln/Doodle3D-Core.git
 cd Doodle3D-Core
 npm install    # Make sure you have installed NPM / NodeJS first
 npm run start

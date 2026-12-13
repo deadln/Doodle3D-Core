@@ -100,13 +100,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Doodle3D/Doodle3D-Core.git"
+    "url": "git+https://github.com/deadln/Doodle3D-Core.git"
   },
   "author": "Casper @Doodle3D",
   "license": "MIT",
   "private": false,
   "bugs": {
-    "url": "https://github.com/Doodle3D/Doodle3D-Core/issues"
+    "url": "https://github.com/deadln/Doodle3D-Core/issues"
   },
-  "homepage": "https://github.com/Doodle3D/Doodle3D-Core#readme"
+  "homepage": "https://github.com/deadln/Doodle3D-Core#readme"
 }
