@@ -89,6 +89,7 @@ export const LOBSTER = 'lobster';
 export const ABRIL_FATFACE = 'abril-fatface';
 export const PLAY = 'play';
 export const FASCINATE = 'fascinate';
+export const ALSSCHLANGESANS_BLACK = 'als-schlangesans-black';
 
 export const FONT_TOOLS = [
   OSWALD,
@@ -98,5 +99,6 @@ export const FONT_TOOLS = [
   LOBSTER,
   ABRIL_FATFACE,
   PLAY,
-  FASCINATE
+  FASCINATE,
+  ALSSCHLANGESANS_BLACK
 ];

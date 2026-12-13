@@ -12,6 +12,7 @@ import lobster_url from '../../fonts/lobster-v23-latin-regular.woff';
 import oswald_url from '../../fonts/oswald-v36-latin-regular.woff';
 import play_url from '../../fonts/play-v12-latin-regular.woff';
 import ranga_url from '../../fonts/ranga-v8-latin-regular.woff';
+import als_schlangesans_black_url from '../../fonts/ALSSchlangesans-Black.woff';
 
 const fontFaces = [
   { url: abril_url,     family: FONT_FACE[contextTools.ABRIL_FATFACE], },
@@ -22,6 +23,7 @@ const fontFaces = [
   { url: oswald_url,    family: FONT_FACE[contextTools.OSWALD], },
   { url: play_url,      family: FONT_FACE[contextTools.PLAY], },
   { url: ranga_url,     family: FONT_FACE[contextTools.RANGA], },
+  { url: als_schlangesans_black_url, family: FONT_FACE[contextTools.ALSSCHLANGESANS_BLACK], },
 ];
 
 jss.createStyleSheet({

@@ -46,5 +46,6 @@ export const FONT_FACE = {
   [contextTools.LOBSTER]: 'Lobster',
   [contextTools.ABRIL_FATFACE]: 'Abril Fatface',
   [contextTools.PLAY]: 'Play',
-  [contextTools.FASCINATE]: 'Fascinate'
+  [contextTools.FASCINATE]: 'Fascinate',
+  [contextTools.ALSSCHLANGESANS_BLACK]: 'ALSSchlangesans-Black'
 };
