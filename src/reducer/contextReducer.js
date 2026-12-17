@@ -76,7 +76,8 @@ export default function (state, action) {
     case contextTools.LOBSTER:
     case contextTools.ABRIL_FATFACE:
     case contextTools.PLAY:
-    case contextTools.FASCINATE: {
+    case contextTools.FASCINATE:
+    case contextTools.ALSSCHLANGESANS_BLACK: {
       const family = FONT_FACE[action.tool];
       const { activeShape } = state.d2;
       if (activeShape && state.objectsById[activeShape].type === 'TEXT') {
