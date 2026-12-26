@@ -267,37 +267,37 @@
 	text-align: center;
 }
 
-#color-light-blue-a { fill: #9fcaea; }
-#color-light-blue-b { fill: #68E1FD; }
-#color-light-blue-c { fill: #01B8FF; }
+#color-light-blue-a { fill: #FFA3A3; }
+#color-light-blue-b { fill: #F01E1E; }
+#color-light-blue-c { fill: #9C1010; }
 
-#color-dark-blue-a { fill: #C8E3FF; }
-#color-dark-blue-b { fill: #7DACFC; }
-#color-dark-blue-c { fill: #0256FF; }
+#color-dark-blue-a { fill: #F7C9A0; }
+#color-dark-blue-b { fill: #FF8A00; }
+#color-dark-blue-c { fill: #8B5A2B; }
 
-#color-purple-a { fill: #EFC9FF; }
-#color-purple-b { fill: #C57EFC; }
-#color-purple-c { fill: #820FF9; }
+#color-purple-a { fill: #FFF3A3; }
+#color-purple-b { fill: #FFD500; }
+#color-purple-c { fill: #C99A1E; }
 
-#color-pink-a { fill: #FFC7EE; }
-#color-pink-b { fill: #FD7BC1; }
-#color-pink-c { fill: #FA047B; }
+#color-pink-a { fill: #B4F0A8; }
+#color-pink-b { fill: #2DB84D; }
+#color-pink-c { fill: #1B5A28; }
 
-#color-red-a { fill: #e392b0; }
-#color-red-b { fill: #FD898A; }
-#color-red-c { fill: #FF2600; }
+#color-red-a { fill: #A6E3FF; }
+#color-red-b { fill: #1FA2F0; }
+#color-red-c { fill: #123F96; }
 
-#color-yellow-a { fill: #ebe994; }
-#color-yellow-b { fill: #FF9201; }
-#color-yellow-c { fill: #AA7942; }
+#color-yellow-a { fill: #D7B4FF; }
+#color-yellow-b { fill: #8E44EC; }
+#color-yellow-c { fill: #4A1A8C; }
 
-#color-green-a { fill: #a5c88e; }
-#color-green-b { fill: #97F294; }
-#color-green-c { fill: #00EA01; }
+#color-green-a { fill: #FFB3DC; }
+#color-green-b { fill: #FF4FA8; }
+#color-green-c { fill: #B0185F; }
 
-#color-black-a { fill: #F4F4F4; }
-#color-black-b { fill: #AAAAAA; }
-#color-black-c { fill: #444444; }
+#color-black-a { fill: #FFFFFF; }
+#color-black-b { fill: #9A9A9A; }
+#color-black-c { fill: #1C1C1C; }
 
 #color-hole-material {
 	fill: url(#holepattern);
