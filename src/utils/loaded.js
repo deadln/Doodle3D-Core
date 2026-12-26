@@ -4,25 +4,27 @@ import FontLoaded from 'font-loaded';
 import { load as loadPattern } from '../d2/Shape.js';
 import { load as loadMatcapMaterial } from '../d3/MatcapMaterial.js';
 import jss from 'jss';
-import abril_url from '../../fonts/abril-fatface-v12-latin-regular.woff';
-import bellefair_url from '../../fonts/bellefair-v6-latin-regular.woff';
-import fascinate_url from '../../fonts/fascinate-v11-latin-regular.woff';
-import joti_url from '../../fonts/joti-one-v11-latin-regular.woff';
-import lobster_url from '../../fonts/lobster-v23-latin-regular.woff';
-import oswald_url from '../../fonts/oswald-v36-latin-regular.woff';
-import play_url from '../../fonts/play-v12-latin-regular.woff';
-import ranga_url from '../../fonts/ranga-v8-latin-regular.woff';
+import kartinki_url from '../../fonts/Kartinki.woff';
+import lobster_url from '../../fonts/Lobster-Regular.woff';
+import merriweather_url from '../../fonts/Merriweather-Black.woff';
+import nunito_url from '../../fonts/Nunito-Black.woff';
+import oswald_url from '../../fonts/Oswald-Bold.woff';
+import play_url from '../../fonts/Play-Regular.woff';
+import russo_one_url from '../../fonts/RussoOne-Regular.woff';
+import seymour_one_url from '../../fonts/SeymourOne-Regular.woff';
+import shantell_sans_url from '../../fonts/ShantellSans-ExtraBold.woff';
 import als_schlangesans_black_url from '../../fonts/ALSSchlangesans-Black.woff';
 
 const fontFaces = [
-  { url: abril_url,     family: FONT_FACE[contextTools.ABRIL_FATFACE], },
-  { url: bellefair_url, family: FONT_FACE[contextTools.BELLEFAIR], },
-  { url: fascinate_url, family: FONT_FACE[contextTools.FASCINATE], },
-  { url: joti_url,      family: FONT_FACE[contextTools.JOTI_ONE], },
-  { url: lobster_url,   family: FONT_FACE[contextTools.LOBSTER], },
-  { url: oswald_url,    family: FONT_FACE[contextTools.OSWALD], },
-  { url: play_url,      family: FONT_FACE[contextTools.PLAY], },
-  { url: ranga_url,     family: FONT_FACE[contextTools.RANGA], },
+  { url: kartinki_url,       family: FONT_FACE[contextTools.KARTINKI], },
+  { url: lobster_url,       family: FONT_FACE[contextTools.LOBSTER], },
+  { url: merriweather_url,  family: FONT_FACE[contextTools.MERRIWEATHER], },
+  { url: nunito_url,        family: FONT_FACE[contextTools.NUNITO], },
+  { url: oswald_url,        family: FONT_FACE[contextTools.OSWALD], },
+  { url: play_url,          family: FONT_FACE[contextTools.PLAY], },
+  { url: russo_one_url,     family: FONT_FACE[contextTools.RUSSO_ONE], },
+  { url: seymour_one_url,   family: FONT_FACE[contextTools.SEYMOUR_ONE], },
+  { url: shantell_sans_url, family: FONT_FACE[contextTools.SHANTELL_SANS], },
   { url: als_schlangesans_black_url, family: FONT_FACE[contextTools.ALSSCHLANGESANS_BLACK], },
 ];
 

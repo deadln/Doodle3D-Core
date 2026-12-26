@@ -39,13 +39,14 @@ export const COLOR_STRING_TO_HEX = {
 };
 
 export const FONT_FACE = {
-  [contextTools.OSWALD]: 'Oswald',
-  [contextTools.RANGA]: 'Ranga',
-  [contextTools.JOTI_ONE]: 'Joti One',
-  [contextTools.BELLEFAIR]: 'Bellefair',
+  [contextTools.KARTINKI]: 'Картинки',
   [contextTools.LOBSTER]: 'Lobster',
-  [contextTools.ABRIL_FATFACE]: 'Abril Fatface',
+  [contextTools.MERRIWEATHER]: 'Merriweather',
+  [contextTools.NUNITO]: 'Nunito',
+  [contextTools.OSWALD]: 'Oswald',
   [contextTools.PLAY]: 'Play',
-  [contextTools.FASCINATE]: 'Fascinate',
+  [contextTools.RUSSO_ONE]: 'Russo One',
+  [contextTools.SEYMOUR_ONE]: 'Seymour One',
+  [contextTools.SHANTELL_SANS]: 'Shantell Sans',
   [contextTools.ALSSCHLANGESANS_BLACK]: 'ALSSchlangesans-Black'
 };

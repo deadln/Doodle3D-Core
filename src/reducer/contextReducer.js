@@ -69,14 +69,15 @@ export default function (state, action) {
       });
     }
 
-    case contextTools.OSWALD:
-    case contextTools.RANGA:
-    case contextTools.JOTI_ONE:
-    case contextTools.BELLEFAIR:
+    case contextTools.KARTINKI:
     case contextTools.LOBSTER:
-    case contextTools.ABRIL_FATFACE:
+    case contextTools.MERRIWEATHER:
+    case contextTools.NUNITO:
+    case contextTools.OSWALD:
     case contextTools.PLAY:
-    case contextTools.FASCINATE:
+    case contextTools.RUSSO_ONE:
+    case contextTools.SEYMOUR_ONE:
+    case contextTools.SHANTELL_SANS:
     case contextTools.ALSSCHLANGESANS_BLACK: {
       const family = FONT_FACE[action.tool];
       const { activeShape } = state.d2;

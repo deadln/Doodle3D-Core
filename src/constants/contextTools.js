@@ -81,24 +81,26 @@ export const ALIGN_TOOLS = [
   ALIGN_BOTTOM
 ];
 
-export const OSWALD = 'oswald';
-export const RANGA = 'ranga';
-export const JOTI_ONE = 'joti-one';
-export const BELLEFAIR = 'bellefair';
+export const KARTINKI = 'kartinki';
 export const LOBSTER = 'lobster';
-export const ABRIL_FATFACE = 'abril-fatface';
+export const MERRIWEATHER = 'merriweather';
+export const NUNITO = 'nunito';
+export const OSWALD = 'oswald';
 export const PLAY = 'play';
-export const FASCINATE = 'fascinate';
+export const RUSSO_ONE = 'russo-one';
+export const SEYMOUR_ONE = 'seymour-one';
+export const SHANTELL_SANS = 'shantell-sans';
 export const ALSSCHLANGESANS_BLACK = 'als-schlangesans-black';
 
 export const FONT_TOOLS = [
-  OSWALD,
-  RANGA,
-  JOTI_ONE,
-  BELLEFAIR,
+  KARTINKI,
   LOBSTER,
-  ABRIL_FATFACE,
+  MERRIWEATHER,
+  NUNITO,
+  OSWALD,
   PLAY,
-  FASCINATE,
+  RUSSO_ONE,
+  SEYMOUR_ONE,
+  SHANTELL_SANS,
   ALSSCHLANGESANS_BLACK
 ];
